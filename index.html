@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mike Rodriguez | Tampa Barber</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0a0a0a;
+    --gold:#c6a75e;
+    --muted:#9f9f9f;
+    --card:#141414;
+}
+
+*{box-sizing:border-box}
+body{
+    margin:0;
+    font-family:Inter, sans-serif;
+    background:var(--bg);
+    color:#fff;
+    line-height:1.6;
+}
+
+.container{
+    max-width:1000px;
+    margin:0 auto;
+    padding:0 20px;
+}
+
+.hero{
+    height:85vh;
+    background:url("https://images.unsplash.com/photo-1599351431202-1e0f0137899a") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-family:"Playfair Display", serif;
+    font-size:48px;
+    margin:0 0 10px;
+    letter-spacing:2px;
+}
+
+.hero p{
+    color:var(--gold);
+    font-weight:500;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:var(--gold);
+    color:#000;
+    font-weight:600;
+    text-decoration:none;
+    letter-spacing:1px;
+}
+
+section{
+    padding:70px 0;
+}
+
+h2{
+    font-family:"Playfair Display", serif;
+    font-size:30px;
+    margin-bottom:30px;
+    text-align:center;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.service{
+    background:var(--card);
+    padding:25px;
+    text-align:center;
+}
+
+.service h3{
+    margin:0 0 10px;
+}
+
+.price{
+    color:var(--gold);
+    font-weight:600;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.testimonials{
+    max-width:700px;
+    margin:0 auto;
+    text-align:center;
+    color:var(--muted);
+}
+
+footer{
+    padding:40px 0;
+    text-align:center;
+    border-top:1px solid #222;
+    color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>MIKE RODRIGUEZ</h1>
+        <p>Precision Fades • Modern Cuts • Tampa, FL</p>
+        <a href="#book" class="btn">BOOK APPOINTMENT</a>
+    </div>
+</section>
+
+<section class="container">
+    <h2>Services</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Haircut</h3>
+            <div class="price">$30</div>
+        </div>
+        <div class="service">
+            <h3>Beard Trim</h3>
+            <div class="price">$15</div>
+        </div>
+        <div class="service">
+            <h3>Haircut + Beard</h3>
+            <div class="price">$40</div>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <h2>Recent Work</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033">
+    </div>
+</section>
+
+<section class="container testimonials">
+    <h2>Client Reviews</h2>
+    <p>"Best fade I've had in Tampa. Super professional and consistent." – James R.</p>
+    <p style="margin-top:15px;">"Clean shop, great vibe, always sharp cuts." – Marcus T.</p>
+</section>
+
+<section id="book" class="container" style="text-align:center;">
+    <h2>Book Your Appointment</h2>
+    <a href="https://booksy.com" class="btn">BOOK NOW</a>
+</section>
+
+<footer>
+    Open Tue–Sat • 9AM – 6PM  
+    <br>123 Barber Lane • Tampa, FL  
+    <br>Instagram @mikecuts
+</footer>
+
+</body>
+</html>
